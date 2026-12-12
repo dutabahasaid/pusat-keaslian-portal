@@ -1,0 +1,4 @@
+project_id = "pusat-keaslian-portal"
+
+[functions.manage-participant]
+verify_jwt = true

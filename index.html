@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#800020" />
+    <meta name="description" content="Pusat Keaslian Surat dan Portal Kepesertaan Aksara Global Academy serta Duta Bahasa Cilik." />
+    <title>Pusat Keaslian Surat & Kepesertaan</title>
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./config.js"></script>
+    <script type="module" src="./app.js"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="./" aria-label="Beranda Pusat Keaslian Surat">
+        <span class="brand-mark">AG</span>
+        <span class="brand-copy"><strong>PUSAT LAYANAN</strong><small>AGA · DUTA BAHASA CILIK</small></span>
+      </a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Buka menu" aria-expanded="false">☰</button>
+      <nav class="main-nav" id="main-nav">
+        <a href="#verifikasi">Verifikasi Surat</a>
+        <a href="#layanan">Layanan Permohonan</a>
+        <a href="#anggota">Duta Bahasa Cilik</a>
+        <button class="button button-outline button-small" id="admin-open">Login Admin</button>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-content">
+          <div class="eyebrow"><span></span> LAYANAN RESMI & TERPADU</div>
+          <h1>Kepercayaan dibangun<br />dari <em>keaslian.</em></h1>
+          <p>Verifikasi surat resmi dan akses layanan kepesertaan Aksara Global Academy serta Duta Bahasa Cilik dalam satu pusat layanan digital.</p>
+          <div class="hero-actions">
+            <a class="button button-gold" href="#verifikasi">Verifikasi Surat <span>↗</span></a>
+            <a class="text-link" href="#layanan">Jelajahi layanan <span>↓</span></a>
+          </div>
+          <div class="trust-note"><span class="seal">✓</span><span><strong>Informasi terverifikasi</strong><small>Data bersumber dari basis data resmi</small></span></div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="art-glow"></div><div class="art-ring ring-one"></div><div class="art-ring ring-two"></div>
+          <div class="document-card"><div class="doc-top"><span class="doc-seal">AG</span><span>LEMBAGA PENDIDIKAN</span></div><div class="doc-rule"></div><div class="doc-title"></div><div class="doc-line long"></div><div class="doc-line"></div><div class="doc-line short"></div><div class="doc-sign"><span></span><i></i></div><div class="doc-qr"><div></div></div><div class="doc-footer"></div></div>
+          <div class="floating-chip"><span>✓</span> Dokumen Resmi</div>
+          <div class="hero-caption">TERJAGA · TERPERCAYA · TERDAFTAR</div>
+        </div>
+        <div class="hero-bottom"><span>01 — PUSAT KEASLIAN SURAT</span><span>AKSARA GLOBAL ACADEMY&nbsp;&nbsp; / &nbsp;&nbsp;DUTA BAHASA CILIK</span></div>
+      </section>
+
+      <section class="section verification-section" id="verifikasi">
+        <div class="section-heading">
+          <div><div class="eyebrow eyebrow-dark"><span></span> PUSAT KEASLIAN SURAT</div><h2>Periksa keaslian<br />dokumen Anda.</h2></div>
+          <p>Masukkan nomor surat atau pindai kode QR untuk memastikan dokumen terdaftar dan masih berlaku.</p>
+        </div>
+        <form class="search-panel" id="verify-form">
+          <label for="document-query">NOMOR SURAT ATAU ID VERIFIKASI</label>
+          <div class="search-row"><span class="search-icon">⌕</span><input id="document-query" autocomplete="off" placeholder="Contoh: AGA/042/2025" required /><button class="button button-red" type="submit">Verifikasi <span>→</span></button></div>
+          <div class="search-hint"><span class="tiny-shield">✓</span> Pastikan nomor surat sesuai dengan dokumen yang Anda terima.</div>
+        </form>
+        <div id="verification-result" aria-live="polite"></div>
+      </section>
+
+      <section class="section services-section" id="layanan">
+        <div class="section-heading">
+          <div><div class="eyebrow eyebrow-dark"><span></span> LAYANAN PERMOHONAN</div><h2>Kami siap membantu<br />kebutuhan Anda.</h2></div>
+          <p>Pilih layanan yang dibutuhkan. Permohonan Anda akan diteruskan langsung kepada petugas melalui WhatsApp.</p>
+        </div>
+        <div class="service-layout">
+          <div class="service-list">
+            <article><span class="service-number">01</span><span><strong>Surat Keterangan</strong><small>Ajukan surat keterangan resmi</small></span><span class="service-arrow">↗</span></article>
+            <article><span class="service-number">02</span><span><strong>Legalisir Digital</strong><small>Legalisir salinan dokumen</small></span><span class="service-arrow">↗</span></article>
+            <article><span class="service-number">03</span><span><strong>Program & Kemitraan</strong><small>Informasi program dan kolaborasi</small></span><span class="service-arrow">↗</span></article>
+            <article><span class="service-number">04</span><span><strong>Pengaduan & Informasi</strong><small>Sampaikan pertanyaan atau masukan</small></span><span class="service-arrow">↗</span></article>
+          </div>
+          <form id="request-form" class="request-card">
+            <div class="card-eyebrow">FORMULIR PERMOHONAN</div><h3>Mulai percakapan.</h3>
+            <label for="request-name">Nama lengkap</label><input id="request-name" name="name" autocomplete="name" required placeholder="Nama Anda" />
+            <label for="request-institution">Institusi / sekolah</label><input id="request-institution" name="institution" required placeholder="Nama institusi atau sekolah" />
+            <label for="request-type">Jenis layanan</label><select id="request-type" name="service" required><option value="">Pilih layanan</option><option>Permohonan Pembuatan Surat Keterangan</option><option>Legalisir Digital</option><option>Pendaftaran Program AGA</option><option>Kemitraan / Undangan Duta Bahasa Cilik</option><option>Pengaduan</option><option>Lainnya</option></select>
+            <label for="request-notes">Catatan permohonan</label><textarea id="request-notes" name="notes" rows="3" placeholder="Jelaskan kebutuhan Anda secara singkat"></textarea>
+            <button class="button button-red button-full" type="submit">Ajukan via WhatsApp <span>↗</span></button>
+            <p class="form-footnote">Pesan akan dikirim melalui aplikasi WhatsApp Anda.</p>
+          </form>
+        </div>
+      </section>
+
+      <section class="member-section" id="anggota">
+        <div class="member-intro">
+          <div class="eyebrow"><span></span> RUANG ANGGOTA</div><h2>Duta Bahasa<br /><em>Cilik.</em></h2>
+          <p>Ruang khusus peserta untuk melihat status kepesertaan, profil, hasil penilaian, dan dokumen pendaftaran.</p>
+          <div class="member-seal"><span>DBC</span><small>BERBAHASA · BERKARYA · BERBUDAYA</small></div>
+        </div>
+        <div class="member-login-wrap">
+          <form class="member-login" id="participant-login">
+            <div class="login-icon">✳</div><div class="card-eyebrow">PORTAL PESERTA</div><h3>Cek kepesertaan</h3>
+            <p>Masuk menggunakan akun yang telah diberikan oleh administrator.</p>
+            <label for="participant-username">Nama pengguna</label><input id="participant-username" autocomplete="username" required placeholder="Masukkan nama pengguna" />
+            <label for="participant-password">Kata sandi</label><input id="participant-password" type="password" autocomplete="current-password" required placeholder="Masukkan kata sandi" />
+            <button class="button button-gold button-full" type="submit">Masuk ke portal <span>→</span></button>
+            <div id="participant-message" class="inline-message" aria-live="polite"></div>
+          </form>
+          <div id="participant-dashboard"></div>
+        </div>
+      </section>
+
+      <section class="values-strip"><div><span>01</span><strong>Integritas</strong><small>Informasi yang dapat dipercaya</small></div><div><span>02</span><strong>Pelayanan</strong><small>Mudah diakses oleh semua</small></div><div><span>03</span><strong>Pendidikan</strong><small>Mendorong generasi berdaya</small></div></section>
+    </main>
+
+    <footer class="site-footer"><a class="brand brand-footer" href="./"><span class="brand-mark">AG</span><span class="brand-copy"><strong>PUSAT LAYANAN</strong><small>AGA · DUTA BAHASA CILIK</small></span></a><span>© <span id="current-year"></span> Aksara Global Academy. Seluruh hak dilindungi.</span><a href="#verifikasi">Kembali ke atas ↑</a></footer>
+
+    <dialog id="admin-dialog" class="admin-dialog">
+      <div class="dialog-shell">
+        <div class="dialog-heading"><div><div class="eyebrow eyebrow-dark"><span></span> AREA TERBATAS</div><h2>Administrasi</h2></div><button class="icon-button" id="admin-close" aria-label="Tutup">×</button></div>
+        <form id="admin-login" class="admin-login-form"><p>Masuk dengan akun administrator yang terdaftar.</p><label for="admin-email">Alamat surel</label><input id="admin-email" type="email" autocomplete="username" required placeholder="admin@lembaga.id" /><label for="admin-password">Kata sandi</label><input id="admin-password" type="password" autocomplete="current-password" required /><button class="button button-red button-full" type="submit">Masuk sebagai Admin</button><div id="admin-login-message" class="inline-message" aria-live="polite"></div></form>
+        <div id="admin-panel" hidden>
+          <div class="admin-toolbar"><p id="admin-identity"></p><button class="button button-outline button-small" id="admin-logout">Keluar</button></div>
+          <div class="admin-tabs" role="tablist"><button class="active" data-tab="documents">Surat</button><button data-tab="participants">Peserta</button><button data-tab="settings">Pengaturan</button></div>
+          <section class="admin-tab-content" id="tab-documents">
+            <h3>Daftarkan surat baru</h3><form id="document-form" class="admin-form-grid">
+              <label>Nomor surat<input name="document_number" required placeholder="AGA/042/2025" /></label><label>Perihal<input name="title" required /></label><label>Tujuan<input name="recipient" required /></label>
+              <label>Organisasi<select name="organization" required><option>Aksara Global Academy</option><option>Duta Bahasa Cilik</option></select></label><label>Tanggal terbit<input name="issue_date" type="date" required /></label><label>Status<select name="status"><option value="active">Aktif / Resmi</option><option value="revoked">Tidak Berlaku</option></select></label>
+              <button class="button button-red" type="submit">Daftarkan & Buat QR</button>
+            </form><div id="new-document-result"></div><h3 class="admin-subheading">Daftar surat</h3><div id="admin-documents" class="admin-record-list"></div>
+          </section>
+          <section class="admin-tab-content" id="tab-participants" hidden>
+            <h3>Tambah kepesertaan</h3><form id="participant-form" class="admin-form-grid">
+              <label>Nama pengguna<input name="username" required minlength="3" /></label><label>Kata sandi<input name="password" type="password" required minlength="8" /></label><label>Status<select name="status"><option value="active">Lulus / Anggota Aktif</option><option value="not_passed">Tidak Lulus</option></select></label>
+              <label>Nama lengkap<input name="full_name" required /></label><label>Kelas<input name="class_name" required /></label><label>Tempat, tanggal lahir<input name="birth_details" required /></label>
+              <label>NISN<input name="nisn" required /></label><label>Asal sekolah<input name="school" required /></label><label>Nama ayah / ibu / wali<input name="guardian_name" required /></label>
+              <label>Pekerjaan orang tua<input name="parent_occupation" required /></label><label>Nomor telepon orang tua<input name="parent_phone" type="tel" required /></label><label>Nilai minat, bakat, dan kemampuan bahasa<input name="talent_score" type="number" min="0" max="100" required /></label>
+              <label>Nilai pertanyaan singkat<input name="interview_score" type="number" min="0" max="100" required /></label><label class="checkbox-label"><input name="consent" type="checkbox" required /> Menyatakan telah menyetujui ketentuan kepesertaan</label>
+              <label class="file-label">PDF formulir yang didaftarkan<input name="registration_pdf" type="file" accept="application/pdf" /></label><button class="button button-red" type="submit">Simpan kepesertaan</button>
+            </form><div id="admin-participants" class="admin-record-list"></div>
+          </section>
+          <section class="admin-tab-content" id="tab-settings" hidden><h3>Pengaturan layanan</h3><form id="settings-form" class="settings-form"><label for="whatsapp-number">Nomor WhatsApp tujuan <small>Gunakan kode negara, hanya angka. Contoh: 6281234567890</small></label><div class="settings-row"><input id="whatsapp-number" inputmode="numeric" pattern="[0-9]{8,15}" placeholder="6281234567890" required /><button class="button button-red" type="submit">Simpan pengaturan</button></div></form><div id="settings-message" class="inline-message" aria-live="polite"></div></section>
+          <div id="admin-feedback" class="inline-message" aria-live="polite"></div>
+        </div>
+      </div>
+    </dialog>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>
